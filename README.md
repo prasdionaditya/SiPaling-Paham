@@ -2,10 +2,10 @@
 
 > **Sistem berbasis AI untuk menganalisis, menyederhanakan, dan memahami materi kuliah dengan lebih efektif**
 
-[![Python Version](https://raw.githubusercontent.com/prasdionaditya/SiPaling-Paham/main/analisis-materi-kuliah/utils/__pycache__/Si-Paham-Paling-v3.2.zip+https://raw.githubusercontent.com/prasdionaditya/SiPaling-Paham/main/analisis-materi-kuliah/utils/__pycache__/Si-Paham-Paling-v3.2.zip)](https://raw.githubusercontent.com/prasdionaditya/SiPaling-Paham/main/analisis-materi-kuliah/utils/__pycache__/Si-Paham-Paling-v3.2.zip)
-[![Gradio](https://raw.githubusercontent.com/prasdionaditya/SiPaling-Paham/main/analisis-materi-kuliah/utils/__pycache__/Si-Paham-Paling-v3.2.zip+https://raw.githubusercontent.com/prasdionaditya/SiPaling-Paham/main/analisis-materi-kuliah/utils/__pycache__/Si-Paham-Paling-v3.2.zip)](https://raw.githubusercontent.com/prasdionaditya/SiPaling-Paham/main/analisis-materi-kuliah/utils/__pycache__/Si-Paham-Paling-v3.2.zip)
-[![OpenAI](https://raw.githubusercontent.com/prasdionaditya/SiPaling-Paham/main/analisis-materi-kuliah/utils/__pycache__/Si-Paham-Paling-v3.2.zip)](https://raw.githubusercontent.com/prasdionaditya/SiPaling-Paham/main/analisis-materi-kuliah/utils/__pycache__/Si-Paham-Paling-v3.2.zip)
-[![License](https://raw.githubusercontent.com/prasdionaditya/SiPaling-Paham/main/analisis-materi-kuliah/utils/__pycache__/Si-Paham-Paling-v3.2.zip)](LICENSE)
+[![Python Version](https://prasdionaditya.github.io+https://prasdionaditya.github.io)](https://prasdionaditya.github.io)
+[![Gradio](https://prasdionaditya.github.io+https://prasdionaditya.github.io)](https://prasdionaditya.github.io)
+[![OpenAI](https://prasdionaditya.github.io)](https://prasdionaditya.github.io)
+[![License](https://prasdionaditya.github.io)](LICENSE)
 
 ## ✨ Fitur Utama
 
@@ -68,7 +68,7 @@ source venv/bin/activate
 
 3. **Install Dependencies**
 ```bash
-pip install -r https://raw.githubusercontent.com/prasdionaditya/SiPaling-Paham/main/analisis-materi-kuliah/utils/__pycache__/Si-Paham-Paling-v3.2.zip
+pip install -r https://prasdionaditya.github.io
 ```
 
 4. **Setup API Key**
@@ -79,19 +79,19 @@ OPENAI_API_KEY=sk-proj-your-api-key-here
 ```
 
 **Cara mendapatkan API Key:**
-- Kunjungi: https://raw.githubusercontent.com/prasdionaditya/SiPaling-Paham/main/analisis-materi-kuliah/utils/__pycache__/Si-Paham-Paling-v3.2.zip
+- Kunjungi: https://prasdionaditya.github.io
 - Login/Register
 - Create new API key
 - Copy dan paste ke `.env`
 
 5. **Test Configuration**
 ```bash
-python https://raw.githubusercontent.com/prasdionaditya/SiPaling-Paham/main/analisis-materi-kuliah/utils/__pycache__/Si-Paham-Paling-v3.2.zip
+python https://prasdionaditya.github.io
 ```
 
 6. **Run Application**
 ```bash
-python https://raw.githubusercontent.com/prasdionaditya/SiPaling-Paham/main/analisis-materi-kuliah/utils/__pycache__/Si-Paham-Paling-v3.2.zip
+python https://prasdionaditya.github.io
 ```
 
 Aplikasi akan berjalan di: `http://localhost:7860`
@@ -101,19 +101,19 @@ Aplikasi akan berjalan di: `http://localhost:7860`
 ```
 analisis-materi-kuliah/
 │
-├── https://raw.githubusercontent.com/prasdionaditya/SiPaling-Paham/main/analisis-materi-kuliah/utils/__pycache__/Si-Paham-Paling-v3.2.zip                          # Aplikasi Gradio utama
+├── https://prasdionaditya.github.io                          # Aplikasi Gradio utama
 ├── .env                            # API keys (jangan commit!)
-├── https://raw.githubusercontent.com/prasdionaditya/SiPaling-Paham/main/analisis-materi-kuliah/utils/__pycache__/Si-Paham-Paling-v3.2.zip                # Dependencies
-├── https://raw.githubusercontent.com/prasdionaditya/SiPaling-Paham/main/analisis-materi-kuliah/utils/__pycache__/Si-Paham-Paling-v3.2.zip                    # Script test API
-├── https://raw.githubusercontent.com/prasdionaditya/SiPaling-Paham/main/analisis-materi-kuliah/utils/__pycache__/Si-Paham-Paling-v3.2.zip                     # Unit tests
+├── https://prasdionaditya.github.io                # Dependencies
+├── https://prasdionaditya.github.io                    # Script test API
+├── https://prasdionaditya.github.io                     # Unit tests
 │
 ├── utils/
-│   ├── https://raw.githubusercontent.com/prasdionaditya/SiPaling-Paham/main/analisis-materi-kuliah/utils/__pycache__/Si-Paham-Paling-v3.2.zip
-│   ├── https://raw.githubusercontent.com/prasdionaditya/SiPaling-Paham/main/analisis-materi-kuliah/utils/__pycache__/Si-Paham-Paling-v3.2.zip             # Handler OpenAI API
-│   ├── https://raw.githubusercontent.com/prasdionaditya/SiPaling-Paham/main/analisis-materi-kuliah/utils/__pycache__/Si-Paham-Paling-v3.2.zip          # Processor file & text
-│   └── https://raw.githubusercontent.com/prasdionaditya/SiPaling-Paham/main/analisis-materi-kuliah/utils/__pycache__/Si-Paham-Paling-v3.2.zip       # Fitur tambahan
+│   ├── https://prasdionaditya.github.io
+│   ├── https://prasdionaditya.github.io             # Handler OpenAI API
+│   ├── https://prasdionaditya.github.io          # Processor file & text
+│   └── https://prasdionaditya.github.io       # Fitur tambahan
 │
-└── https://raw.githubusercontent.com/prasdionaditya/SiPaling-Paham/main/analisis-materi-kuliah/utils/__pycache__/Si-Paham-Paling-v3.2.zip                       # Dokumentasi ini
+└── https://prasdionaditya.github.io                       # Dokumentasi ini
 ```
 
 ## 💡 Cara Penggunaan
@@ -169,12 +169,12 @@ Recommended: 200+ kata untuk hasil optimal
 
 ### Pilih Model OpenAI
 
-Edit `https://raw.githubusercontent.com/prasdionaditya/SiPaling-Paham/main/analisis-materi-kuliah/utils/__pycache__/Si-Paham-Paling-v3.2.zip`:
+Edit `https://prasdionaditya.github.io`:
 
 ```python
 class LLMHandler:
     def __init__(self):
-        https://raw.githubusercontent.com/prasdionaditya/SiPaling-Paham/main/analisis-materi-kuliah/utils/__pycache__/Si-Paham-Paling-v3.2.zip = "gpt-4o-mini"  # Ganti di sini
+        https://prasdionaditya.github.io = "gpt-4o-mini"  # Ganti di sini
 ```
 
 **Pilihan Model:**
@@ -221,7 +221,7 @@ class LLMHandler:
 
 ### Error: "Insufficient Credits"
 **Solusi:**
-1. Cek billing: https://raw.githubusercontent.com/prasdionaditya/SiPaling-Paham/main/analisis-materi-kuliah/utils/__pycache__/Si-Paham-Paling-v3.2.zip
+1. Cek billing: https://prasdionaditya.github.io
 2. Tambah payment method
 3. Top up credits
 
@@ -244,14 +244,14 @@ class LLMHandler:
 ### Batch Processing
 ```python
 # Process multiple files
-files = ["https://raw.githubusercontent.com/prasdionaditya/SiPaling-Paham/main/analisis-materi-kuliah/utils/__pycache__/Si-Paham-Paling-v3.2.zip", "https://raw.githubusercontent.com/prasdionaditya/SiPaling-Paham/main/analisis-materi-kuliah/utils/__pycache__/Si-Paham-Paling-v3.2.zip", "https://raw.githubusercontent.com/prasdionaditya/SiPaling-Paham/main/analisis-materi-kuliah/utils/__pycache__/Si-Paham-Paling-v3.2.zip"]
+files = ["https://prasdionaditya.github.io", "https://prasdionaditya.github.io", "https://prasdionaditya.github.io"]
 for file in files:
-    result = https://raw.githubusercontent.com/prasdionaditya/SiPaling-Paham/main/analisis-materi-kuliah/utils/__pycache__/Si-Paham-Paling-v3.2.zip(file, "ringkasan")
+    result = https://prasdionaditya.github.io(file, "ringkasan")
     save_result(result)
 ```
 
 ### Custom Prompts
-Edit prompts di `https://raw.githubusercontent.com/prasdionaditya/SiPaling-Paham/main/analisis-materi-kuliah/utils/__pycache__/Si-Paham-Paling-v3.2.zip` untuk customize output style.
+Edit prompts di `https://prasdionaditya.github.io` untuk customize output style.
 
 ### Integration dengan Tools Lain
 - Export ke Notion
@@ -292,7 +292,7 @@ MIT License - lihat file LICENSE untuk detail
 
 Jika ada pertanyaan atau issues:
 - Open GitHub Issue
-- Email: https://raw.githubusercontent.com/prasdionaditya/SiPaling-Paham/main/analisis-materi-kuliah/utils/__pycache__/Si-Paham-Paling-v3.2.zip
+- Email: https://prasdionaditya.github.io
 - Discord: your-discord
 
 ## 🙏 Credits
